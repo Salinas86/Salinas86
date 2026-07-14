@@ -50,8 +50,11 @@ Soy un apasionado de la tecnología, el desarrollo de software y la resolución 
 
 ### 📫 ¿Cómo contactarme?
 
-- **LinkedIn:** [Tu Perfil de LinkedIn](https://www.linkedin.com/in/john-fredy-salinas-tacum%C3%A1-33394b264/)
-- **Correo Electrónico:** [tu-correo@email.com](salinasjohnf@gmail.com) 
+- **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/john-fredy-salinas-tacum%C3%A1-33394b264/)
+- **Correo Electrónico:** [Correo](salinasjohnf@gmail.com)
+<p align="center">
+  <i>"El único modo de hacer un gran trabajo es amar lo que haces."</i>
+</p>
 
 ---
 
